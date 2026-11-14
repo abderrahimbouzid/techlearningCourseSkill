@@ -1,0 +1,7 @@
+{
+  "name": "techlearning-course",
+  "description": "Create full courses (narrated videos, lesson pages, quizzes, projects, certificate, badges) in the TECH Learning design and push them to an Opigno site.",
+  "version": "1.0.0",
+  "author": { "name": "abderrahimbouzid", "url": "https://github.com/abderrahimbouzid" },
+  "repository": "https://github.com/abderrahimbouzid/techlearningCourseSkill"
+}

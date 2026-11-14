@@ -1,0 +1,10 @@
+.env
+*.state.json
+images.json
+out_*/
+branding_*/
+audio_*/
+narration_*.json
+*.wav
+__pycache__/
+*.pyc

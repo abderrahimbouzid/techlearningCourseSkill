@@ -1,0 +1,17 @@
+{
+  "name": "techlearning",
+  "owner": {
+    "name": "abderrahimbouzid",
+    "url": "https://github.com/abderrahimbouzid"
+  },
+  "metadata": {
+    "description": "TECH Learning skills: build complete courses for Opigno LMS in the TECH Learning design."
+  },
+  "plugins": [
+    {
+      "name": "techlearning-course",
+      "source": "./plugin",
+      "description": "Create full courses (narrated videos, lesson pages, quizzes, projects, certificate, badges) in the TECH Learning design and push them to an Opigno site."
+    }
+  ]
+}
